@@ -2,9 +2,8 @@
 
 ## Identificação
 
-**Nome completo:** Guilherme Augusto Honorato dos Santos  
-**Curso:** Análise e Desenvolvimento de Sistemas  
-
+**Nome completo:** Bernardo Rocha Fernando  
+**Curso:** Ciências da Computação
 ## Heurísticas de Nielsen
 
 ### 1. Visibilidade do Status do Sistema
